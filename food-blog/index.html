@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>African Continental Dishes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f9f9f6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(0, 0, 0, 0.8);
+    }
+    .navbar a {
+      color: #fff !important;
+      font-weight: 600;
+    }
+    .navbar a:hover {
+      color: #ffcc00 !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('images/3.jpeg') center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      z-index: 2;
+    }
+
+    /* Section Titles */
+    .section-title {
+      text-align: center;
+      margin: 50px 0 30px;
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #333;
+      position: relative;
+    }
+    .section-title::after {
+      content: "";
+      width: 80px;
+      height: 4px;
+      background: #ff0000;
+      display: block;
+      margin: 10px auto;
+      border-radius: 2px;
+    }
+
+    /* Dish Cards */
+    .food-card {
+      transition: transform 0.3s, box-shadow 0.3s;
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+    .food-card img {
+      height: 200px;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+    .food-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .food-card:hover img {
+      transform: scale(1.1);
+    }
+    .card-body {
+      background: #fff;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+    }
+    footer a {
+      color: #ffcc00;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="#">African Foods</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon text-white"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#ghana">Ghana</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nigeria">Nigeria</a></li>
+          <li class="nav-item"><a class="nav-link" href="#togo">Togo</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>AFRICAN CONTINENTAL DISHES</h1>
+  </section>
+
+  <!-- Ghana Section -->
+  <section id="ghana" class="container">
+    <h2 class="section-title">Ghanaian Dishes</h2>
+    Ghanaian cuisine has a rich and diverse history shaped by centuries of tradition, trade, and cultural exchange. As one of the first regions in Sub-Saharan Africa to encounter global trading networks, Ghana’s food reflects a blend of indigenous practices and outside influences, while still preserving its unique local identity.
+
+Indigenous Foundations
+The foundation of Ghanaian cuisine lies in staple crops such as millet, sorghum, and yams, which were cultivated long before colonial contact. Later, maize and cassava, introduced from the Americas during the 16th and 17th centuries, became central to Ghanaian diets. These ingredients allowed for the creation of dishes like kenkey (fermented corn dough) and gari (grated, dried cassava), which remain staples today.
+
+Colonial Influence and Trade
+The arrival of Europeans along the Gold Coast brought not only trade but also new ingredients and culinary ideas. Tomatoes, chilies, and beans, for example, were introduced through the Columbian Exchange and quickly became embedded in local cooking. Over time, these imports merged seamlessly with native foods, giving rise to stews, soups, and sauces that are now central to Ghanaian meals.
+
+Cultural Diversity
+Ghana is home to more than 100 ethnic groups, each contributing distinctive culinary traditions. For example, the Akan people are known for fufu (pounded cassava and plantain), the Ewe people for their rich fish-based soups, and the Ga people for kenkey served with pepper sauce and fried fish. Food in Ghana is not only nourishment but also a cultural expression of identity, unity, and hospitality.
+
+Communal and Social Role
+Historically, Ghanaian dishes were prepared and eaten communally, reinforcing family bonds and community ties. Food plays a vital role in traditional ceremonies, festivals, and rites of passage. Special dishes such as waakye (rice and beans) or jollof rice are shared at celebrations and have become symbols of Ghanaian pride both locally and abroad.
+
+Modern Evolution
+In recent decades, Ghanaian cuisine has gained international recognition, with dishes like jollof rice sparking friendly culinary rivalries across West Africa. Urbanization and globalization have also influenced cooking methods, introducing fast food and modern variations. However, traditional dishes remain central, with many chefs creatively blending old and new to keep Ghana’s culinary heritage alive.
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card food-card">
+          <img src="images/fufu.jpg" class="card-img-top" alt="Fufu and Soup">
+          <div class="card-body">
+            <h3 class="card-title">Fufu with Light Soup</h3>
+            <p class="card-text">A Sunday classic, made with cassava and plantain, served with goat meat or chicken soup.</p>
+            <h4>Description: </h4> Fufu is a soft, stretchy dough made from boiled and pounded cassava, plantain, or yam.
+
+Served with: Light soup (tomato-based), groundnut soup (peanut-based), or palm nut soup.
+
+Common proteins: Goat meat, chicken, smoked fish, or snails.
+<br>
+Cultural significance: A traditional Sunday meal and a staple in the Akan and Ashanti cultures.
+
+Cultural Significance
+Traditionally, fufu with light soup is served during special occasions such as family gatherings, weddings, festivals, and even after Sunday church services. Among the Akan and Ashanti people, it holds a particularly important place, symbolizing warmth, togetherness, and a deep sense of home.
+
+How It’s Enjoyed
+Eating fufu is an experience in itself. A small portion is pinched off by hand, shaped into a ball, dipped into the soup, and swallowed whole. This unique eating style connects the person with the food in a communal and cultural way that goes beyond taste.
+
+A Dish That Travels
+Today, fufu with light soup is enjoyed not only across Ghana but also throughout West Africa and in Ghanaian communities worldwide. It has become a dish that represents Ghanaian identity abroad, proudly carried into international restaurants and homes.
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card food-card">
+          <img src="images/banku and tilapia.jpg" class="card-img-top" alt="Banku and Tilapia">
+          <div class="card-body">
+            <h3 class="card-title">Banku & Tilapia</h3>
+            <p class="card-text">Fermented corn and cassava dough with smoky grilled tilapia and spicy sauce.</p>
+            <h4>Description:</h4> Banku is a fermented mixture of corn and cassava dough, cooked into a smooth, starchy ball.
+
+Served with: Grilled tilapia and a spicy pepper sauce (shito or green chili sauce).
+
+Region: Common among the Ewe and Fante people.
+<br>
+Banku with grilled tilapia is one of the most celebrated dishes in Ghana, a true reflection of the country’s vibrant food culture. It combines a hearty starch with fresh fish, creating a flavorful and satisfying meal that is both everyday food and a delicacy for special occasions.
+<br> The Tilapia
+Tilapia, a freshwater fish abundant in Ghana’s rivers and lakes, is usually seasoned with spices, ginger, garlic, and pepper before being grilled to perfection. The fish is often served whole, its smoky, crispy exterior giving way to tender, juicy flesh inside. When paired with banku, it creates a perfect harmony of flavors—mild, tangy starch balanced by savory, spicy fish.
+
+The Perfect Pairing
+Banku and tilapia is almost always accompanied by a fiery pepper sauce (shito or fresh pepper blend) and sometimes sliced vegetables like onions, tomatoes, and green peppers. This combination brings together sourness, heat, and smokiness for a truly unforgettable meal.
+
+Cultural Significance
+This dish has grown beyond its ethnic roots to become a national favorite. In cities like Accra, it is a popular street food and restaurant specialty, enjoyed by all classes of society. Banku and tilapia is often eaten at night spots, gatherings, and celebrations, making it a social dish that represents friendship and togetherness.
+
+Beyond Ghana
+With the spread of Ghanaian communities across the world, banku and tilapia has gained international recognition, often showcased as one of Ghana’s must-try delicacies. It is a dish that proudly carries Ghana’s culinary identity across borders.
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card food-card">
+          <img src="images/waakye.jpg" class="card-img-top" alt="Waakye">
+          <div class="card-body">
+            <h3 class="card-title">Waakye</h3>
+            <p class="card-text">A mix of rice and beans, served with eggs, spaghetti, gari, plantain, and shito.</p>
+            Description: A mix of rice and beans, cooked together with dried millet leaves to give it a reddish color.
+
+Served with: Boiled eggs, spaghetti (optional), fried plantain, gari, meat or fish, shito, and salad.
+
+Breakfast or lunch staple: Found widely at roadside food joints.
+<br> 
+At its core, waakye is a simple but delicious combination of rice and beans, cooked together with dried millet leaves that give the dish its signature brownish color and earthy taste. The word “waakye” comes from the Hausa phrase “shinkafa da wake”, meaning “rice and beans,” showing the influence of the Hausa people of northern Ghana in its origins.
+<br>
+Cultural Significance
+Waakye is most commonly enjoyed as a breakfast or brunch meal, often purchased from roadside vendors who wrap it in plantain leaves. This traditional style of serving keeps the food warm and adds a subtle aroma. In Ghana, the phrase “let’s go for waakye” is more than an invitation to eat—it’s an opportunity to socialize, catch up with friends, and start the day with energy.
+<br>
+From Street Food to National Pride
+Though waakye began as a humble street food, it has grown into a national treasure enjoyed by all social classes. From simple roadside kiosks to high-end restaurants, waakye remains a favorite across Ghana. Today, it is also celebrated globally in Ghanaian restaurants abroad, where it introduces people to the diversity of West African cuisine.
+<br>
+Why Waakye Stands Out
+Waakye’s appeal lies in its balance—nutritious, flavorful, and versatile. It is one of the few meals that bring together multiple textures and tastes on a single plate, symbolizing the diversity and richness of Ghanaian food culture.
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nigeria Section -->
+  <section id="nigeria" class="container">
+    <h2 class="section-title">Nigerian Dishes</h2>
+    <br> 
+    Nigeria, the most populous country in Africa, is home to a rich culinary tradition shaped by its diverse ethnic groups, climates, and history. With over 250 ethnicities, Nigerian cuisine reflects a wide variety of flavors, cooking methods, and cultural influences, making it one of the most vibrant food cultures in the world.
+
+Staple Ingredients
+Nigerian dishes are built around staple foods such as yam, cassava, rice, beans, plantain, and maize. These are often paired with leafy vegetables, palm oil, groundnuts, spices, and an array of meats and fish. The diversity of ingredients allows for meals that are both hearty and deeply flavorful.
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card food-card">
+          <img src="images/Nigerian-okra-soup-jpg.jpg" class="card-img-top" alt="Eba with Okra Soup">
+          <div class="card-body">
+            <h5 class="card-title">Eba with Okra Soup</h5>
+            <p class="card-text">A cassava-based swallow paired with rich okra soup, popular in Yoruba and Igbo homes.</p>
+            <br> Eba is a staple Nigerian “swallow” food made from cassava flour, also known as garri. To prepare it, hot water is poured over the garri and stirred until it forms a smooth, stretchy dough-like consistency. Eba can be made firm or soft depending on preference, and its slightly sour taste makes it the perfect companion to hearty soups.
+
+The Okra Soup
+Okra soup, locally called ila alasepo among the Yoruba people, is a thick, slippery, and flavorful soup made from fresh okra pods. The okra gives the soup its signature viscous texture, which makes it easy to swallow with eba. It is often cooked with palm oil, onions, tomatoes, peppers, and richly seasoned meats such as beef, goat, fish, or stockfish. Crayfish and assorted spices add depth, while leafy greens like spinach or ugu (pumpkin leaves) enrich the flavor and nutritional value.
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card food-card">
+          <img src="images/Egusi with Amala.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Egusi with Amala</h5>
+            <p class="card-text">A rich melon seed soup served with yam-based amala, a Yoruba favorite.</p>
+            <br>
+            Why They Go Together
+The pairing of egusi and amala is a culinary match made in heaven. The softness of amala balances the bold, nutty flavors of egusi, making every bite wholesome and deeply satisfying. Eaten by hand in the traditional way, small morsels of amala are dipped into the egusi soup and swallowed, making it both a cultural and sensory experience.
+<br>
+Cultural Significance
+Amala with egusi is especially popular among the Yoruba people of southwestern Nigeria, where it is considered a staple food. It is commonly served at family gatherings, parties, and festive occasions, symbolizing hospitality and abundance. Beyond its Yoruba roots, however, egusi soup is enjoyed across all regions of Nigeria, making this pairing a unifying dish in the country’s culinary identity.
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card food-card">
+          <img src="images/fufu with Afang soup.jpg" class="card-img-top" alt="Fufu with Afang Soup">
+          <div class="card-body">
+            <h5 class="card-title">Fufu with Afang Soup</h5>
+            <p class="card-text">Fermented cassava fufu with Afang vegetable soup from the Efik and Ibibio people.</p>
+            <br>
+            The Perfect Pairing
+When eaten with fufu, Afang soup becomes an experience of textures and flavors. The smooth, stretchy fufu balances the slightly fibrous Afang leaves, while the palm oil and crayfish bring out the soup’s bold, smoky flavor. Eaten by hand in the traditional style, small pieces of fufu are dipped into the soup and swallowed—making the meal hearty, comforting, and deeply satisfying.
+<br>
+Cultural Significance
+For the Efik and Ibibio people, Afang soup is more than just food—it is a cultural symbol. It is often prepared during weddings, festivals, family gatherings, and important celebrations, where it is served as a dish of honor to guests. Sharing Afang soup with fufu reflects hospitality, unity, and pride in cultural heritage.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Togo Section -->
+  <section id="togo" class="container">
+    <h2 class="section-title">Togolese Dishes</h2>
+    <br>
+    Togolese cuisine is a vibrant reflection of the country’s cultural mosaic — a blend of traditional West African roots, French colonial influences, and coastal freshness. Stretching from the fertile southern coast to the rugged northern highlands, the food of Togo captures the spirit of its people: warm, communal, and full of life. Meals are not just about nourishment; they are a language of family, celebration, and cultural pride.
+    <br>
+    Core Ingredients
+At the center of Togolese cooking are simple, local staples: maize, cassava, yam, rice, beans, and plantain. These are often paired with fresh vegetables such as okra, jute leaves, spinach, and tomatoes, along with seafood, poultry, and meat. Palm oil, chili peppers, garlic, and onions bring depth and flavor, while fermentation techniques give some dishes their unique sour notes.
+<br>
+Cultural Style of Eating
+Like much of West Africa, Togolese meals are often communal, eaten by hand, and shared from one bowl. This reflects values of togetherness, hospitality, and respect for tradition. Food is also closely tied to ceremonies, festivals, and ancestral customs, making it more than just daily sustenance.
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card food-card">
+          <img src="images/akoume.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Akoumé with Okra Sauce</h5>
+            <p class="card-text">National dish of Togo made from maize flour, served with sauces and smoked fish.</p>
+            <br>
+            How It’s Eaten
+Eating akoumé with okra sauce is as much about tradition as it is about taste. A small piece of akoumé is pinched off by hand, shaped into a ball, and dipped into the sauce before being swallowed. The smooth maize dough pairs beautifully with the slippery, spiced okra stew, creating a deeply satisfying meal.
+<br>
+Cultural Significance
+Akoumé with okra sauce is more than everyday food—it is a cultural treasure. It is commonly served for lunch or dinner across Togo, but also plays a role in gatherings, celebrations, and traditional events. Sharing akoumé signifies hospitality and community spirit, as everyone eats from the same bowl in many households
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card food-card">
+          <img src="images/ayimolou.png" class="card-img-top" alt="Ayimolou">
+          <div class="card-body">
+            <h5 class="card-title">Ayimolou</h5>
+            <p class="card-text">Rice and beans cooked with tomato sauce, often enjoyed with fried plantains or fish.</p>
+            <br> 
+            Cultural Significance
+In Togo, Ayimolou is often seen as a symbol of simplicity and comfort. For many families, it is the go-to dish on busy days because it is quick, filling, and nutritious. It is also a popular meal sold by food vendors, especially in Lomé, where workers and students enjoy it as a cheap but satisfying lunch. Beyond being practical, Ayimolou has become a cultural identity dish, representing Togolese creativity in turning basic ingredients into something deeply enjoyable.
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card food-card">
+          <img src="images/koklomeme.jpg" class="card-img-top" alt="Koklo Mémé">
+          <div class="card-body">
+            <h5 class="card-title">Koklo Mémé</h5>
+            <p class="card-text">Grilled spicy chicken marinated in chili, garlic, ginger, and African spices.</p>
+            <br>
+            Koklo Mémé is one of Togo’s most cherished traditional dishes, known for its smoky, spicy, and deeply satisfying flavors. The name comes from the word “koklo”, meaning chicken in the Ewe language, and “mémé”, which refers to the process of roasting or grilling. Together, Koklo Mémé translates to “grilled chicken,” but it is much more than that — it is a dish bursting with the essence of Togolese spices and culture.
+<br>
+<h4>Preparation</h4>
+The dish begins with chicken marinated in a rich spice blend that often includes garlic, ginger, onion, chili peppers, and a mix of local herbs. The marinade seeps into the chicken, infusing it with heat and flavor. The chicken is then slow-grilled or roasted, traditionally over a charcoal fire, which gives it a smoky aroma and a crispy, golden-brown skin while keeping the meat juicy inside.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-4 mt-5">
+    <p>&copy; 2025 African Continental Dishes | All Rights Reserved</p>
+    <div>
+     <h2>Group 5 | The Best</h2>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
